@@ -1,0 +1,33 @@
+project:
+  name: demo_project_name
+
+environment:
+  file: environments/env.yml
+
+objects:
+
+  - name: databases
+    path: databases/
+
+  - name: warehouses
+    path: warehouses/
+
+  - name: schemas
+    path: schemas/
+    depends_on:
+      - databases
+
+  - name: tables
+    path: tables/
+    depends_on:
+      - schemas
+
+  - name: views
+    path: views/
+    depends_on:
+      - tables
+
+  - name: roles
+    path: roles/
+    depends_on:
+      - views

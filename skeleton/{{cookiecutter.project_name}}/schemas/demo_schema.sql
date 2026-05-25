@@ -1,0 +1,1 @@
+CREATE SCHEMA IF NOT EXISTS {{ demo_database }}.{{ demo_schema }};

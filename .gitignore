@@ -1,0 +1,26 @@
+# Python cache
+__pycache__/
+
+# Virtual environment
+venv/
+
+# Environment variables
+.env
+
+# Logs
+*.log
+
+# Airflow artifacts
+logs/
+
+# dbt target folder
+target/
+
+# dbt packages
+dbt_packages/
+
+# VS Code settings
+.vscode/
+
+# Mac files
+.DS_Store
